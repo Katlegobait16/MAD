@@ -1,0 +1,16 @@
+# Generated files
+*.iml
+.gradle
+/local.properties
+/.idea
+/build
+/captures
+
+# OS files
+.DS_Store
+
+# Submission artifacts (DO NOT PUSH TO GITHUB)
+*.apk
+*.aab
+*.jks
+*.keystore
